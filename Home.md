@@ -16,3 +16,5 @@ any hard disk
 a Internet Card 
 
 this are the requirements for every program. If one program have different requirements you need to look in the documentation of it.
+
+[Usage](https://github.com/MobilGame06/Opencomputers-Hub-Installer/wiki/Installer-Usage)
