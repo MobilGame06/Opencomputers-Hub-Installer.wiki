@@ -1,0 +1,14 @@
+### Requirements
+a pc with:
+
+any CPU/APU
+
+any graphics card
+
+any Memory
+
+any hard disk
+
+a Internet Card 
+
+a NFC Programmer from [ZettaIndustries](https://www.curseforge.com/minecraft/mc-mods/zetta-industries) 
