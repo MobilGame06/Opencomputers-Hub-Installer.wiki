@@ -1,4 +1,4 @@
-Welcome to the Opencompuers-Hub-Installer wiki!
+Welcome to the Opencomputers-Hub-Installer wiki!
 
 Here you see everythinh about the installer and the programms
 
