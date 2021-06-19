@@ -12,3 +12,6 @@ any hard disk
 a Internet Card 
 
 a NFC Programmer from [ZettaIndustries](https://www.curseforge.com/minecraft/mc-mods/zetta-industries) 
+
+### Instalation
+Type in the installer `nfcwriter`
