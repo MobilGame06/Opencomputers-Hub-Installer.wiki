@@ -7,7 +7,7 @@ a pc with:
 
 any CPU/APU
 
-any graphics card tier 3
+graphics card tier 3
 
 any Memory
 
