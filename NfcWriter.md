@@ -3,7 +3,7 @@ a pc with:
 
 any CPU/APU
 
-any graphics card
+graphics card tier 3
 
 any Memory
 
