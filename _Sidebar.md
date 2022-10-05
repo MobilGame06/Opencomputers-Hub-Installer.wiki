@@ -6,10 +6,11 @@
 **Programm Tutorials**
 * [Nfc Reader](https://github.com/MobilGame06/Opencomputers-Hub-Installer/wiki/NfcReader)
 * [Nfc Writer](https://github.com/MobilGame06/Opencomputers-Hub-Installer/wiki/NfcWriter)
-* [Printer](https://github.com/MobilGame06/Opencomputers-Hub-Installer/wiki/Printer-(server-client))
+
 
 
 
 
 **Other Wikis(EXTERNEL)**
 * [OPENDNS](https://github.com/MobilGame06/OpenDNS/wiki)
+* [Printer](https://github.com/MobilGame06/Opencomputers-Hub-Installer/wiki/Printer-(server-client))
