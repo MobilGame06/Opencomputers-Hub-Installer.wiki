@@ -1,0 +1,1 @@
+[Documentation](https://github.com/MobilGame06/OpenDNS/wiki)
