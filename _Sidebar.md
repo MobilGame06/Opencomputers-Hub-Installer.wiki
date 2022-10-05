@@ -12,5 +12,5 @@
 
 
 **Other Wikis(EXTERNEL)**
-* [OPENDNS](https://github.com/MobilGame06/OpenDNS/wiki)
+* [OPENDNS](https://github.com/MobilGame06/Opencomputers-Hub-Installer/wiki/OpenDNS)
 * [Printer](https://github.com/MobilGame06/Opencomputers-Hub-Installer/wiki/Printer-(server-client))
