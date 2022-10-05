@@ -6,6 +6,7 @@
 **Programm Tutorials**
 * [Nfc Reader](https://github.com/MobilGame06/Opencomputers-Hub-Installer/wiki/NfcReader)
 * [Nfc Writer](https://github.com/MobilGame06/Opencomputers-Hub-Installer/wiki/NfcWriter)
+* [Free Memory](https://github.com/MobilGame06/Opencomputers-Hub-Installer/wiki/Free-Memory)
 
 
 
